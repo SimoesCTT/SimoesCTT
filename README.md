@@ -26,21 +26,6 @@ Firmware → kernel → compiler → security tools → robotics → apps. One l
 - 📦 **Signed RPM + DEB repository** (GPG-signed, dnf/zypper + apt): https://simoesctt.github.io/packages/
 - 📱 **Android apps on RuStore**
 
-## Books — OLYSSIPO
-
-**Flagship: *She-Wolves & Infanticidal Whores*** — a provocative title, a serious subject, no easy answers. 180 pages of polemical non-fiction on infanticide (2025).
-- Smashwords: https://www.smashwords.com/books/view/1837266
-- Barnes & Noble (ebook $10 / paperback $60.99): https://www.barnesandnoble.com/w/she-wolves-infanticidal-whores-anf-simoes/1148081114
-
-**Co-flagship: *The Phantom People: An Epilogue of Absence and Invention*** (Olympia Publishers) — https://olympiapublishers.com/book/the-phantom-people-an-epilogue-of-absence-and-invention
-
-Also by Americo Simoes:
-- *In the Shadow of the Kurgan* — [Smashwords](https://www.smashwords.com/books/view/1634765) · [$1 on itch.io](https://amexsimoesgmailcom.itch.io/in-the-shadow-of-the-kurgan-a-compendium-of-the-indigenous-people-of-europe)
-- *The Time Weaver's Tapestry* + Vol. 2 — https://www.smashwords.com/books/view/1837534
-- *The Splitting of the Moon*
-- *The Cornfield*
-
-📚 Full catalogue: https://www.smashwords.com/profile/view/A.N.F._Simoes
 
 ## Follow the build
 
